@@ -8,3 +8,8 @@ Run the tests: `pip install pytest && pytest -q`. Three tests fail today. See `I
 Run `python -m jobfeed.server`, then request
 `GET http://127.0.0.1:8000/jobs?city=Pune&q=analyst`. Results are JSON,
 fresher-only by default, and sorted newest first.
+
+## Netlify
+
+Netlify serves the same endpoint using the included serverless function. After
+deploying, request `/jobs?city=Pune&q=analyst` from the site's URL.
